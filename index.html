@@ -3,14 +3,14 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Juan Francisco Morales Plaza — Desarrollador Frontend / Full Stack (Angular · React · IA)</title>
-<meta name="description" content="Portfolio de Juan Francisco Morales Plaza, desarrollador Frontend / Full Stack junior en Málaga: Angular, React, Next.js, TypeScript, Java, Python, SQL e integración de IA generativa (API de Claude). Proyectos, experiencia y contacto.">
+<title>Juan Francisco Morales Plaza — Desarrollador Full Stack Junior (Angular + Spring Boot)</title>
+<meta name="description" content="Portfolio de Juan Francisco Morales Plaza, desarrollador Full Stack junior en Málaga especializado en Angular y Java/Spring Boot, con tests, CI y PostgreSQL, desarrollo con IA (Spec-Driven Development + TDD) e integración de IA generativa (API de Claude). Proyectos como FleetFlow, FixFlow y Gimnasio App, experiencia y contacto.">
 <meta name="author" content="Juan Francisco Morales Plaza">
 
 <!-- vista previa al compartir el enlace (LinkedIn, InfoJobs, WhatsApp...) -->
 <meta property="og:type" content="website">
-<meta property="og:title" content="Juan Francisco Morales Plaza — Desarrollador Frontend / Full Stack">
-<meta property="og:description" content="Angular, React, Next.js y TypeScript. Proyectos con IA generativa integrada. Málaga · remoto.">
+<meta property="og:title" content="Juan Francisco Morales Plaza — Desarrollador Full Stack Junior">
+<meta property="og:description" content="Full Stack junior Angular + Java/Spring Boot. Proyectos con tests, CI y demo en vivo, e IA generativa como valor añadido. Málaga · remoto.">
 <meta property="og:url" content="https://juanfranciscomp30.github.io/portfolio-juanfrancisco/">
 <meta property="og:image" content="https://juanfranciscomp30.github.io/portfolio-juanfrancisco/images/portfolioJF.jpg">
 <meta property="og:locale" content="es_ES">
@@ -21,7 +21,7 @@
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Juan Francisco Morales Plaza",
-  "jobTitle": "Desarrollador Frontend / Full Stack",
+  "jobTitle": "Desarrollador Full Stack Junior",
   "email": "mailto:juanfranciscomoralesplaza30@gmail.com",
   "url": "https://juanfranciscomp30.github.io/portfolio-juanfrancisco/",
   "address": { "@type": "PostalAddress", "addressLocality": "Alhaurín el Grande", "addressRegion": "Málaga", "addressCountry": "ES" },
@@ -29,7 +29,7 @@
     "https://www.linkedin.com/in/juan-francisco-morales-plaza-383115254/",
     "https://github.com/Juanfranciscomp30"
   ],
-  "knowsAbout": ["Angular", "React", "Next.js", "TypeScript", "JavaScript", "Java", "Python", "SQL", "Inteligencia Artificial", "API de Claude (Anthropic)"]
+  "knowsAbout": ["Angular", "Java", "Spring Boot", "React", "Next.js", "TypeScript", "JavaScript", "Python", "SQL", "PostgreSQL", "Inteligencia Artificial", "API de Claude (Anthropic)"]
 }
 </script>
 
@@ -53,6 +53,7 @@
   <nav class="nav-links" id="navLinks">
     <a href="#inicio" class="nav-link active" data-nav>inicio</a>
     <a href="#sobre-mi" class="nav-link" data-nav>sobre-mí</a>
+    <a href="#metodo" class="nav-link" data-nav>ia-sdd</a>
     <a href="#trayectoria" class="nav-link" data-nav>trayectoria</a>
     <a href="#proyectos" class="nav-link" data-nav>proyectos</a>
     <a href="#stack" class="nav-link" data-nav>stack</a>
@@ -81,20 +82,24 @@
       <h1 class="hero-title">
         Juan Francisco<br><span>Morales Plaza</span>
       </h1>
-      <h2 class="hero-role">Desarrollador Frontend / Full Stack — Angular · React · TypeScript · IA</h2>
+      <h2 class="hero-role">Desarrollador Full Stack Junior — Angular + Java/Spring Boot</h2>
       <p class="hero-lead">
-        Base técnica en sistemas y redes, especializado en construir interfaces sólidas
-        con Angular y React, en automatizar procesos de datos y en integrar
-        <strong>inteligencia artificial generativa</strong> en aplicaciones reales.
-        Con sede en Alhaurín el Grande, Málaga.
+        Construyo aplicaciones completas con <strong>Angular</strong> en el frontend y
+        <strong>Java + Spring Boot</strong> en la API, sobre PostgreSQL, con tests y CI.
+        Trabajo con <strong>desarrollo asistido por IA</strong> siguiendo
+        <strong>SDD</strong>, <strong>TDD</strong> y agentes conectados por <strong>MCP</strong>:
+        yo decido y reviso, la IA implementa. Alhaurín el Grande, Málaga · disponible en remoto o en Málaga.
       </p>
 
       <div class="hero-actions">
         <a href="CV_Juan_Francisco.pdf" class="btn btn-primary" download>
           <i class='bx bx-download'></i> Descargar CV
         </a>
+        <a href="CV_Juan_Francisco_EN.pdf" class="btn btn-ghost" download>
+          <i class='bx bx-download'></i> CV (EN)
+        </a>
         <a href="#destacado" class="btn btn-ghost">
-          <i class='bx bx-bot'></i> Ver proyecto con IA
+          <i class='bx bx-rocket'></i> Ver proyectos
         </a>
         <a href="#contacto" class="btn btn-ghost">Hablemos</a>
       </div>
@@ -112,14 +117,121 @@
     </a>
   </section>
 
-  <!-- PROYECTO DESTACADO — lo primero que se ve después del hero -->
+  <!-- PROYECTOS DESTACADOS — lo primero que se ve después del hero -->
   <section class="spotlight" id="destacado">
     <div class="section-head reveal">
-      <span class="section-index">★ proyecto destacado</span>
-      <h2>Gimnasio App <span>+ asistente IA</span></h2>
-      <p class="section-sub">PWA real para el gimnasio de un familiar, con un asistente construido sobre la API de Claude.</p>
+      <span class="section-index">★ proyectos destacados</span>
+      <h2>Lo que he <span>construido</span></h2>
+      <p class="section-sub">Tres aplicaciones full stack con demo en vivo: FleetFlow, un SaaS para empresas de transporte hecho con Spec-Driven Development, TDD y app móvil instalable; FixFlow, con Angular + Spring Boot, tests y CI; y una app con IA generativa integrada.</p>
     </div>
 
+    <!-- FleetFlow: proyecto principal, SaaS hecho con SDD + TDD e IA como herramienta de ingeniería -->
+    <article class="project-card featured spotlight-card reveal">
+      <div style="display:flex;flex-direction:column;align-items:center;gap:14px">
+        <a class="spotlight-media" style="width:100%" href="https://fleetflow-9g5s.onrender.com" target="_blank" rel="noopener">
+          <img src="https://raw.githubusercontent.com/Juanfranciscomp30/fleetflow/main/docs/readme/inicio.jpg" alt="Panel de inicio de FleetFlow con el resumen del día: rutas, flota, incidencias y avisos de caducidades" width="1600" height="1000" loading="lazy">
+        </a>
+        <a class="spotlight-media" style="width:52%" href="https://fleetflow-9g5s.onrender.com" target="_blank" rel="noopener">
+          <img src="https://raw.githubusercontent.com/Juanfranciscomp30/fleetflow/main/docs/readme/conductor-movil.jpg" alt="App móvil instalable de FleetFlow: pantalla Mi ruta del conductor con las paradas y los botones Sube y Baja" width="1170" height="1992" loading="lazy">
+        </a>
+      </div>
+      <div class="spotlight-body">
+        <div class="project-head">
+          <h3>FleetFlow <span class="test-badge"><i class='bx bx-check-shield'></i> SDD + TDD · 764 tests</span></h3>
+          <span class="project-status live">demo en vivo</span>
+        </div>
+        <p>Plataforma SaaS multiempresa para pymes de transporte escolar y de trabajadores:
+          rutas, flota, pasajeros, incidencias, presupuestos y facturación en un solo sitio,
+          con <strong>app móvil instalable</strong> para el conductor y un enlace de seguimiento
+          para las familias. Sustituye al Excel, al WhatsApp y a las facturas a mano.</p>
+        <ul class="ai-features">
+          <li><strong>Spec-Driven Development + TDD:</strong> 26 specs con criterios
+            <em>Dado / Cuando / Entonces</em>; cada criterio tiene su test, escrito en rojo antes
+            de implementar. Claude Code implementa guiado por <code>CLAUDE.md</code>; yo decido
+            producto y arquitectura y reviso cada PR.</li>
+          <li><strong>App instalable (PWA):</strong> el conductor marca quién sube y baja, comparte
+            el GPS real del móvil y sigue trabajando sin cobertura. Se instala en Android e iPhone
+            sin pasar por ninguna tienda.</li>
+          <li><strong>Tiempo real:</strong> mapa en vivo con Leaflet y SignalR, enlace privado para
+            que las familias vean dónde está el autocar y avisos de retraso por correo.</li>
+          <li><strong>Arquitectura:</strong> monolito modular en .NET 10 con Clean Architecture.
+            Los módulos solo se comunican por sus <em>Contracts</em>, verificado con NetArchTest.
+            PostgreSQL con un esquema por módulo, multiempresa, Outbox propio y Redis.</li>
+          <li><strong>Calidad:</strong> 764 tests (420 de backend con xUnit y Testcontainers, 344 de
+            frontend con Vitest), <code>main</code> protegida y CI en GitHub Actions. Se despliega
+            como imagen Docker en Render.</li>
+        </ul>
+        <ul class="project-tags">
+          <li>.NET 10</li><li>C#</li><li>Minimal APIs</li><li>Angular 22</li><li>PWA</li>
+          <li>Leaflet</li><li>SignalR</li><li>PostgreSQL</li><li>Redis</li><li>.NET Aspire</li>
+          <li>Docker</li><li>Render</li>
+          <li class="tag-test">xUnit</li><li class="tag-test">Testcontainers</li>
+          <li class="tag-test">NetArchTest</li><li class="tag-test">Vitest</li>
+          <li class="tag-test">GitHub Actions</li>
+          <li class="tag-ai">SDD</li><li class="tag-ai">TDD</li><li class="tag-ai">Claude Code</li>
+        </ul>
+        <div class="project-links">
+          <a href="https://fleetflow-9g5s.onrender.com" target="_blank" rel="noopener">
+            <i class='bx bx-link-external'></i> Probar la demo
+          </a>
+          <a href="https://github.com/Juanfranciscomp30/fleetflow" target="_blank" rel="noopener">
+            <i class='bx bxl-github'></i> Ver código
+          </a>
+          <a href="https://github.com/Juanfranciscomp30/fleetflow/blob/main/docs/specs/README.md" target="_blank" rel="noopener">
+            <i class='bx bx-file'></i> Ver las 26 specs
+          </a>
+        </div>
+        <p class="project-note">Usuarios demo (contraseña <code>Demo2026!</code>): <code>admin@autocaresdemo.es</code>
+          (administración), <code>oficina@autocaresdemo.es</code> (oficina) y <code>conductor@autocaresdemo.es</code>
+          (conductor). Prueba esto: entra como administración y abre <strong>Mapa en vivo</strong>; en el móvil,
+          entra como conductor y marca que sube un alumno, y verás el cambio al momento.
+          <strong>Instalar la app:</strong> en Android, menú de usuario → <em>Instalar app</em>; en iPhone, Safari →
+          Compartir → <em>Añadir a pantalla de inicio</em>. La demo está en un plan gratuito: la primera carga puede tardar alrededor de 1 minuto.</p>
+      </div>
+    </article>
+    <!-- FixFlow: Angular + Java/Spring Boot con tests y CI -->
+    <article class="project-card featured featured-alt spotlight-card reveal">
+      <a class="spotlight-media" href="https://fixflow-green.vercel.app" target="_blank" rel="noopener">
+        <img src="images/fixflow-tablero.jpg" alt="Tablero Kanban de FixFlow con las reparaciones repartidas por estado: recibido, en diagnóstico, esperando aprobación, en reparación, listo para recoger y entregado" width="900" height="688" loading="lazy">
+      </a>
+      <div class="spotlight-body">
+        <div class="project-head">
+          <h3>FixFlow <span class="test-badge"><i class='bx bx-check-shield'></i> tests + CI</span></h3>
+          <span class="project-status live">completo</span>
+        </div>
+        <p>Gestor de reparaciones para talleres informáticos: recepción de equipos,
+          seguimiento de cada reparación y métricas del taller. Nace de mi experiencia
+          como técnico reparando equipos.</p>
+        <ul class="ai-features">
+          <li><strong>Tablero Kanban:</strong> arrastrar y soltar con Angular CDK, flujo de
+            estados con historial de cambios y exportación a CSV.</li>
+          <li><strong>API REST segura:</strong> Spring Boot 4 con Spring Security y JWT,
+            roles de administración y de técnico.</li>
+          <li><strong>Datos versionados:</strong> PostgreSQL con migraciones en Flyway y todo
+            el entorno levantado con Docker Compose.</li>
+          <li><strong>Calidad:</strong> 43 tests de backend (JUnit 5, Mockito, MockMvc) y 15 de
+            frontend (Vitest), que se ejecutan en cada push con GitHub Actions.</li>
+        </ul>
+        <ul class="project-tags">
+          <li>Angular 22</li><li>Angular CDK</li><li>Angular Material</li>
+          <li>Java 21</li><li>Spring Boot 4</li><li>Spring Security + JWT</li>
+          <li>PostgreSQL</li><li>Flyway</li><li>Docker</li>
+          <li class="tag-test">JUnit 5</li><li class="tag-test">Mockito</li>
+          <li class="tag-test">Vitest</li><li class="tag-test">GitHub Actions</li>
+        </ul>
+        <div class="project-links">
+          <a href="https://fixflow-green.vercel.app" target="_blank" rel="noopener">
+            <i class='bx bx-link-external'></i> Probar la demo
+          </a>
+          <a href="https://github.com/Juanfranciscomp30/fixflow" target="_blank" rel="noopener">
+            <i class='bx bxl-github'></i> Ver código
+          </a>
+        </div>
+        <p class="project-note">Entra con los botones de demo del login ("Administración" o "Técnico").
+          La API está en un plan gratuito: la primera carga puede tardar unos 30 s.</p>
+      </div>
+    </article>
+    <!-- Gimnasio App: segundo destacado, la IA como valor añadido -->
     <article class="project-card featured spotlight-card reveal">
       <a class="spotlight-media" href="https://gimnasio-app-livid.vercel.app/" target="_blank" rel="noopener">
         <img src="images/gimnasio-ia.gif" alt="Demo del asistente IA: el socio genera su plan de entreno y nutrición, y el admin ve el resumen semanal y los avisos redactados por la IA" width="720" height="784" loading="lazy">
@@ -162,6 +274,7 @@
           <p class="project-note">Acceso demo — admin: <code>admin@demo.com</code> / <code>Demo1234</code> · usuario: <code>usuario@demo.com</code> / <code>Demo1234</code></p>
       </div>
     </article>
+
   </section>
 
   <!-- SOBRE MI -->
@@ -175,30 +288,33 @@
       <div class="about-avatar reveal">
         <div class="avatar-mark"><img src="images/portfolioJF.jpg" alt="JF"></div>
         <ul class="about-tags">
-          <li>Proactivo</li>
-          <li>Curioso</li>
-          <li>Resolutivo</li>
-          <li>Trabajo en equipo</li>
-          <li>Humilde</li>
-          <li>Disponibilidad total</li>
+          <li>Disponibilidad inmediata</li>
+          <li>Remoto o Málaga</li>
+          <li>Inglés B1 (Cambridge)</li>
           <li>Carné de conducir</li>
         </ul>
       </div>
 
       <div class="about-content reveal">
         <p>
-          Cuento con una sólida base técnica —Sistemas Microinformáticos y Redes, y
-          Desarrollo de Aplicaciones Web— y experiencia integral en el desarrollo de
-          aplicaciones y en el análisis de datos. Mi enfoque va más allá de escribir
-          código: me apasiona participar en el ciclo de vida completo de los proyectos,
-          proponer soluciones y automatizar flujos de trabajo que optimicen la eficiencia
-          operativa.
+          Empecé reparando ordenadores, me formé en Desarrollo de Aplicaciones Web y he
+          trabajado en los dos lados del software: en <strong>Tour10</strong> migré
+          componentes de un backoffice a Angular Material y construí un filtro de búsqueda
+          nuevo, y en <strong>Opplus</strong> automaticé el envío de informes a clientes
+          con Python, SQL y Google Apps Script.
         </p>
         <p>
-          Me defino como un profesional proactivo, curioso y resolutivo, con capacidad
-          para integrarme en equipos y adaptarme rápido a nuevas tecnologías. Busco retos
-          que me permitan seguir aprendiendo entre el desarrollo orientado a usuario y la
-          complejidad de la ingeniería de datos.
+          Fuera del trabajo construyo aplicaciones completas para aprender de verdad:
+          FleetFlow, un SaaS para empresas de transporte con app móvil, 26 specs y 764 tests;
+          FixFlow, con Angular, Spring Boot, tests y CI; y una app de gimnasio con un
+          asistente de IA sobre la API de Claude. Todas nacen de problemas reales: FixFlow,
+          de mi etapa como técnico, y la del gimnasio, de la necesidad de un familiar.
+        </p>
+        <p>
+          Busco mi siguiente puesto como desarrollador full stack con Angular y
+          Java/Spring Boot, en remoto o en Málaga, en un equipo donde pueda aportar desde el
+          primer día y seguir creciendo. Lo que aprendí en datos (SQL, automatización) lo aporto
+          como extra, y mi forma de trabajar con IA (SDD, TDD y MCP) la aporto desde el primer día.
         </p>
         <p class="about-extra">
           <i class='bx bx-certification'></i> Carta de recomendación disponible (Tour10) &nbsp;·&nbsp;
@@ -208,12 +324,60 @@
     </div>
   </section>
 
+
+  <!-- COMO TRABAJO CON IA (SDD) -->
+  <section class="method" id="metodo">
+    <div class="section-head reveal">
+      <span class="section-index">02</span>
+      <h2>Cómo trabajo <span>con IA</span></h2>
+      <p class="section-sub">Hoy la IA escribe buena parte del código. Mi trabajo es decidir qué se construye, cómo y con qué garantías. Este es mi flujo, basado en Spec-Driven Development (SDD).</p>
+    </div>
+
+    <ol class="method-flow reveal">
+      <li class="method-step">
+        <span class="method-num">01 · spec.md</span>
+        <h3><i class='bx bx-file'></i> Especificar</h3>
+        <p>Escribo qué hay que construir, para quién y con qué criterios de aceptación. Sin especificación aprobada no se escribe código.</p>
+      </li>
+      <li class="method-step">
+        <span class="method-num">02 · plan + ADR</span>
+        <h3><i class='bx bx-git-branch'></i> Decidir</h3>
+        <p>La IA propone opciones; yo elijo la arquitectura y dejo cada decisión documentada para poder explicarla y defenderla.</p>
+      </li>
+      <li class="method-step">
+        <span class="method-num">03 · agente + MCP</span>
+        <h3><i class='bx bx-bot'></i> Implementar</h3>
+        <p>Claude trabaja conectado al repositorio por MCP, en una rama por funcionalidad, siguiendo la spec y las reglas del proyecto.</p>
+      </li>
+      <li class="method-step">
+        <span class="method-num">04 · TDD + CI</span>
+        <h3><i class='bx bx-check-shield'></i> Verificar</h3>
+        <p>Tests primero. Nada se fusiona sin los tests en verde en GitHub Actions y sin mi revisión del Pull Request.</p>
+      </li>
+    </ol>
+
+    <div class="method-extra reveal">
+      <div class="method-box">
+        <h3><i class='bx bx-wrench'></i> Herramientas</h3>
+        <ul class="tech-list">
+          <li>SDD</li><li>TDD</li><li>MCP</li><li>Claude Code</li><li>Skills</li><li>CLAUDE.md</li>
+          <li>API de Claude</li><li>JSON + Zod</li><li>GitHub Actions</li>
+        </ul>
+      </div>
+      <div class="method-box">
+        <h3><i class='bx bx-bulb'></i> Por qué así</h3>
+        <p>Los límites claros (especificación, reglas del proyecto y tests) hacen que la IA sea fiable. Con <strong>skills</strong> le doy a la IA mis convenciones una sola vez, en lugar de repetirlas en cada petición.</p>
+        <p class="method-proof"><i class='bx bx-check'></i> En práctica: <a href="#destacado">FleetFlow</a>, con 26 specs, 764 tests y cada PR revisada contra su spec, y <a href="#destacado">FixFlow</a>, desarrollado con Claude por MCP y con 58 tests en CI.</p>
+      </div>
+    </div>
+  </section>
+
   <!-- TRAYECTORIA — STACK DE SISTEMA (elemento firma) -->
   <section class="journey" id="trayectoria">
     <div class="section-head reveal">
-      <span class="section-index">02</span>
+      <span class="section-index">03</span>
       <h2>Mi <span>trayectoria</span></h2>
-      <p class="section-sub">Leída de abajo arriba, tal y como se construyó: primero la base de sistemas, luego el desarrollo web, y ahora datos.</p>
+      <p class="section-sub">Ordenada como una pila: arriba lo más reciente (datos), debajo el desarrollo web y, en la base, sistemas y redes. Pulsa cada capa para abrirla.</p>
     </div>
 
     <div class="stack-wrap reveal">
@@ -232,13 +396,14 @@
         <div class="layer-body">
           <div class="entry">
             <div class="entry-meta">
-              <span class="entry-period">2025 — 2026</span>
+              <span class="entry-period">ago 2025 — ago 2026</span>
               <span class="entry-tag">Experiencia</span>
             </div>
             <h4>Data Engineer — Opplus</h4>
-            <p>Automatizaciones con Google Apps Script y Google Colab, notebooks en
-              Python, consultas SQL y trabajo con servicios AWS. Gestión del trabajo con
-              herramientas de organización de tareas.</p>
+            <p>Automaticé el envío recurrente de informes a clientes con datos sensibles y la
+              gestión de tablas de datos, combinando Google Apps Script, notebooks de Python
+              en Google Colab, consultas SQL y servicios de AWS. Trabajo organizado por
+              tareas con herramientas de gestión de proyectos.</p>
           </div>
         </div>
       </article>
@@ -256,14 +421,15 @@
         <div class="layer-body">
           <div class="entry">
             <div class="entry-meta">
-              <span class="entry-period">2025</span>
-              <span class="entry-tag">Experiencia</span>
+              <span class="entry-period">abr — jun 2025</span>
+              <span class="entry-tag">Prácticas</span>
             </div>
             <h4>Desarrollador Full Stack (foco Frontend) — Tour10</h4>
             <p>Refactoricé y migré componentes de una interfaz próxima a quedar obsoleta hacia
-              Angular Material, y desarrollé un nuevo filtro de búsqueda para el backoffice.
-              Gestión de tareas con Jira, control de versiones con Bitbucket, documentación
-              técnica con Confluence y flujo de trabajo con GitFlow.</p>
+              Angular Material y desarrollé un nuevo filtro de búsqueda para el backoffice,
+              trabajando con AngularJS, Bootstrap, Java y SQL. Gestión de tareas con Jira,
+              control de versiones con Bitbucket, documentación técnica con Confluence y
+              flujo de trabajo con GitFlow.</p>
           </div>
           <div class="entry">
             <div class="entry-meta">
@@ -291,17 +457,8 @@
         <div class="layer-body">
           <div class="entry">
             <div class="entry-meta">
-              <span class="entry-period">2022</span>
-              <span class="entry-tag">Experiencia</span>
-            </div>
-            <h4>Técnico Informático — Tienda física</h4>
-            <p>Reparación de equipos y actualización de sistemas. Atención al cliente y
-              soporte técnico presencial.</p>
-          </div>
-          <div class="entry">
-            <div class="entry-meta">
-              <span class="entry-period">2023</span>
-              <span class="entry-tag">Experiencia · Erasmus</span>
+              <span class="entry-period">mar — jun 2023</span>
+              <span class="entry-tag">Prácticas · Erasmus</span>
             </div>
             <h4>Técnico de Hardware — Geo PC (Salerno, Italia)</h4>
             <p>Prácticas de 3 meses: montaje de equipos de sobremesa y portátiles,
@@ -318,14 +475,6 @@
               con nociones de software (HTML, CSS y JavaScript) que marcó el rumbo de mi
               carrera.</p>
           </div>
-          <div class="entry">
-            <div class="entry-meta">
-              <span class="entry-period">2017 — 2021</span>
-              <span class="entry-tag">Educación</span>
-            </div>
-            <h4>Educación Secundaria Obligatoria</h4>
-            <p>IES Antonio Gala (Alhaurín el Grande).</p>
-          </div>
         </div>
       </article>
     </div>
@@ -334,9 +483,9 @@
   <!-- PROYECTOS -->
   <section class="projects" id="proyectos">
     <div class="section-head reveal">
-      <span class="section-index">03</span>
-      <h2>Proyectos <span>personales</span></h2>
-      <p class="section-sub">Código propio, fuera del trabajo, con el stack que quiero seguir usando.</p>
+      <span class="section-index">04</span>
+      <h2>Otros <span>proyectos</span></h2>
+      <p class="section-sub">Más código propio: un frontend con Vue 3 y el e-commerce de mi Trabajo de Fin de Grado.</p>
     </div>
 
     <div class="project-grid reveal">
@@ -385,44 +534,53 @@
   <!-- STACK TECNOLOGICO -->
   <section class="techstack" id="stack">
     <div class="section-head reveal">
-      <span class="section-index">04</span>
+      <span class="section-index">05</span>
       <h2>Stack <span>técnico</span></h2>
     </div>
 
     <div class="tech-grid reveal">
       <div class="tech-col">
-        <h3><i class='bx bx-window-alt'></i> Frontend</h3>
+        <h3><i class='bx bx-window-alt'></i> Frontend principal</h3>
         <ul class="tech-list">
-          <li>Angular</li><li>Angular Material</li><li>React</li><li>Vue.js</li>
-          <li>Next.js</li><li>TypeScript</li><li>Tailwind CSS</li><li>HTML5</li>
-          <li>CSS3</li><li>Bootstrap</li>
+          <li>Angular</li><li>TypeScript</li><li>RxJS</li><li>Angular Material</li>
+          <li>Angular CDK</li><li>HTML5</li><li>CSS3</li>
         </ul>
       </div>
       <div class="tech-col">
-        <h3><i class='bx bx-server'></i> Backend</h3>
+        <h3><i class='bx bx-server'></i> Backend principal</h3>
         <ul class="tech-list">
-          <li>Java</li><li>JavaScript</li><li>Node.js</li><li>PHP</li><li>Laravel</li>
-          <li>Prisma</li><li>Python</li><li>SQL</li><li>PostgreSQL</li><li>APIs REST</li>
+          <li>Java 21</li><li>Spring Boot</li><li>Spring Security (JWT)</li>
+          <li>Spring Data JPA</li><li>APIs REST</li><li>C# / .NET 10</li><li>SignalR</li>
         </ul>
       </div>
       <div class="tech-col">
-        <h3><i class='bx bx-bot'></i> Inteligencia Artificial</h3>
+        <h3><i class='bx bx-data'></i> Datos</h3>
         <ul class="tech-list">
-          <li>API de Claude (Anthropic)</li><li>IA generativa / LLMs</li>
-          <li>Prompt engineering</li><li>Salidas estructuradas (JSON + Zod)</li>
+          <li>SQL</li><li>PostgreSQL</li><li>Flyway</li><li>MySQL / MariaDB</li>
         </ul>
       </div>
       <div class="tech-col">
-        <h3><i class='bx bx-cloud'></i> Cloud &amp; Datos</h3>
+        <h3><i class='bx bx-check-shield'></i> Calidad y DevOps</h3>
         <ul class="tech-list">
-          <li>AWS</li><li>Supabase</li><li>Vercel</li><li>Google Apps Script</li>
+          <li>JUnit 5</li><li>Mockito</li><li>MockMvc</li><li>Vitest</li>
+          <li>xUnit</li><li>Testcontainers</li>
+          <li>Docker</li><li>GitHub Actions (CI)</li><li>Git / GitFlow</li>
         </ul>
       </div>
       <div class="tech-col">
-        <h3><i class='bx bx-terminal'></i> Herramientas</h3>
+        <h3><i class='bx bx-bot'></i> Desarrollo con IA</h3>
         <ul class="tech-list">
-          <li>Git</li><li>GitHub</li><li>Bitbucket</li><li>Jira</li>
-          <li>Confluence</li><li>GitFlow</li>
+          <li>SDD</li><li>TDD</li><li>MCP</li><li>Claude Code y skills</li>
+          <li>API de Claude (Anthropic)</li><li>Salidas estructuradas (JSON + Zod)</li>
+          <li>Prompt engineering</li>
+        </ul>
+      </div>
+      <div class="tech-col">
+        <h3><i class='bx bx-layer'></i> También he trabajado con</h3>
+        <ul class="tech-list">
+          <li>React / Next.js</li><li>Vue 3</li><li>Node.js</li><li>PHP / Laravel</li>
+          <li>Python</li><li>AWS</li><li>Google Apps Script</li><li>Supabase</li>
+          <li>Vercel</li><li>Render</li><li>Jira / Confluence</li>
         </ul>
       </div>
     </div>
@@ -445,7 +603,7 @@
   <!-- CONTACTO -->
   <section class="contact" id="contacto">
     <div class="section-head reveal">
-      <span class="section-index">05</span>
+      <span class="section-index">06</span>
       <h2>Hablemos</h2>
       <p class="section-sub">¿Un proyecto, una vacante o simplemente charlar de tecnología? Escríbeme.</p>
     </div>
