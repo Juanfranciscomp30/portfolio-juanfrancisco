@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Juan Francisco Morales Plaza — Desarrollador Full Stack Junior (Angular + Spring Boot)</title>
-<meta name="description" content="Portfolio de Juan Francisco Morales Plaza, desarrollador Full Stack junior en Málaga especializado en Angular y Java/Spring Boot, con tests, CI y PostgreSQL, e integración de IA generativa (API de Claude). Proyectos, experiencia y contacto.">
+<meta name="description" content="Portfolio de Juan Francisco Morales Plaza, desarrollador Full Stack junior en Málaga especializado en Angular y Java/Spring Boot, con tests, CI y PostgreSQL, desarrollo con IA (Spec-Driven Development + TDD) e integración de IA generativa (API de Claude). Proyectos como FleetFlow, FixFlow y Gimnasio App, experiencia y contacto.">
 <meta name="author" content="Juan Francisco Morales Plaza">
 
 <!-- vista previa al compartir el enlace (LinkedIn, InfoJobs, WhatsApp...) -->
@@ -103,6 +103,11 @@
         </a>
         <a href="#contacto" class="btn btn-ghost">Hablemos</a>
       </div>
+
+      <a href="#destacado" style="display:inline-flex;align-items:center;gap:10px;margin-top:22px;padding:10px 18px;border:1px solid #ff9d4d;border-radius:999px;background:rgba(255,157,77,0.12);color:#e6edf3;font-size:14px;line-height:1.4;text-decoration:none;box-shadow:0 0 28px rgba(255,157,77,0.35)">
+        <span style="background:#ff9d4d;color:#0e1a24;font-family:'JetBrains Mono',monospace;font-weight:700;font-size:11px;padding:3px 9px;border-radius:20px">NUEVO</span>
+        <span><strong>FleetFlow</strong>: SaaS para empresas de transporte con app móvil instalable, 26 specs y 764 tests. Pruébalo →</span>
+      </a>
     </div>
 
     <div class="hero-side">
@@ -122,11 +127,76 @@
     <div class="section-head reveal">
       <span class="section-index">★ proyectos destacados</span>
       <h2>Lo que he <span>construido</span></h2>
-      <p class="section-sub">Dos aplicaciones full stack con demo en vivo: FixFlow, mi proyecto principal con Angular + Spring Boot, tests y CI, y una app con IA generativa integrada.</p>
+      <p class="section-sub">Tres aplicaciones full stack con demo en vivo: FleetFlow, un SaaS para empresas de transporte hecho con Spec-Driven Development, TDD y app móvil instalable; FixFlow, con Angular + Spring Boot, tests y CI; y una app con IA generativa integrada.</p>
     </div>
 
-    <!-- FixFlow: proyecto principal, el stack Angular + Java que más piden -->
-    <article class="project-card featured spotlight-card reveal">
+    <!-- FleetFlow: proyecto principal, SaaS hecho con SDD + TDD e IA como herramienta de ingeniería -->
+    <article class="project-card featured spotlight-card reveal" style="position:relative;overflow:visible;margin-top:18px;border-width:2px;box-shadow:0 0 45px rgba(255,157,77,0.28)">
+      <span style="position:absolute;top:-15px;left:24px;z-index:2;background:#ff9d4d;color:#0e1a24;font-family:'JetBrains Mono',monospace;font-weight:700;font-size:12px;letter-spacing:0.5px;padding:6px 14px;border-radius:20px;box-shadow:0 4px 14px rgba(0,0,0,0.35)">★ NUEVO · PROYECTO ESTRELLA</span>
+      <div style="display:flex;flex-direction:column;align-items:center;gap:14px">
+        <a class="spotlight-media" style="width:100%" href="https://fleetflow-9g5s.onrender.com" target="_blank" rel="noopener">
+          <img src="https://raw.githubusercontent.com/Juanfranciscomp30/fleetflow/main/docs/readme/inicio.jpg" alt="Panel de inicio de FleetFlow con el resumen del día: rutas, flota, incidencias y avisos de caducidades" width="1600" height="1000" loading="lazy">
+        </a>
+        <a class="spotlight-media" style="width:52%" href="https://fleetflow-9g5s.onrender.com" target="_blank" rel="noopener">
+          <img src="https://raw.githubusercontent.com/Juanfranciscomp30/fleetflow/main/docs/readme/conductor-movil.jpg" alt="App móvil instalable de FleetFlow: pantalla Mi ruta del conductor con las paradas y los botones Sube y Baja" width="1170" height="1992" loading="lazy">
+        </a>
+      </div>
+      <div class="spotlight-body">
+        <div class="project-head">
+          <h3>FleetFlow <span class="test-badge"><i class='bx bx-check-shield'></i> SDD + TDD · 764 tests</span></h3>
+          <span class="project-status live">demo en vivo</span>
+        </div>
+        <p>Plataforma SaaS multiempresa para pymes de transporte escolar y de trabajadores:
+          rutas, flota, pasajeros, incidencias, presupuestos y facturación en un solo sitio,
+          con <strong>app móvil instalable</strong> para el conductor y un enlace de seguimiento
+          para las familias. Sustituye al Excel, al WhatsApp y a las facturas a mano.</p>
+        <ul class="ai-features">
+          <li><strong>Spec-Driven Development + TDD:</strong> 26 specs con criterios
+            <em>Dado / Cuando / Entonces</em>; cada criterio tiene su test, escrito en rojo antes
+            de implementar. Claude Code implementa guiado por <code>CLAUDE.md</code>; yo decido
+            producto y arquitectura y reviso cada PR.</li>
+          <li><strong>App instalable (PWA):</strong> el conductor marca quién sube y baja, comparte
+            el GPS real del móvil y sigue trabajando sin cobertura. Se instala en Android e iPhone
+            sin pasar por ninguna tienda.</li>
+          <li><strong>Tiempo real:</strong> mapa en vivo con Leaflet y SignalR, enlace privado para
+            que las familias vean dónde está el autocar y avisos de retraso por correo.</li>
+          <li><strong>Arquitectura:</strong> monolito modular en .NET 10 con Clean Architecture.
+            Los módulos solo se comunican por sus <em>Contracts</em>, verificado con NetArchTest.
+            PostgreSQL con un esquema por módulo, multiempresa, Outbox propio y Redis.</li>
+          <li><strong>Calidad:</strong> 764 tests (420 de backend con xUnit y Testcontainers, 344 de
+            frontend con Vitest), <code>main</code> protegida y CI en GitHub Actions. Se despliega
+            como imagen Docker en Render.</li>
+        </ul>
+        <ul class="project-tags">
+          <li>.NET 10</li><li>C#</li><li>Minimal APIs</li><li>Angular 22</li><li>PWA</li>
+          <li>Leaflet</li><li>SignalR</li><li>PostgreSQL</li><li>Redis</li><li>.NET Aspire</li>
+          <li>Docker</li><li>Render</li>
+          <li class="tag-test">xUnit</li><li class="tag-test">Testcontainers</li>
+          <li class="tag-test">NetArchTest</li><li class="tag-test">Vitest</li>
+          <li class="tag-test">GitHub Actions</li>
+          <li class="tag-ai">SDD</li><li class="tag-ai">TDD</li><li class="tag-ai">Claude Code</li>
+        </ul>
+        <div class="project-links">
+          <a href="https://fleetflow-9g5s.onrender.com" target="_blank" rel="noopener">
+            <i class='bx bx-link-external'></i> Probar la demo
+          </a>
+          <a href="https://github.com/Juanfranciscomp30/fleetflow" target="_blank" rel="noopener">
+            <i class='bx bxl-github'></i> Ver código
+          </a>
+          <a href="https://github.com/Juanfranciscomp30/fleetflow/blob/main/docs/specs/README.md" target="_blank" rel="noopener">
+            <i class='bx bx-file'></i> Ver las 26 specs
+          </a>
+        </div>
+        <p class="project-note">Usuarios demo (contraseña <code>Demo2026!</code>): <code>admin@autocaresdemo.es</code>
+          (administración), <code>oficina@autocaresdemo.es</code> (oficina) y <code>conductor@autocaresdemo.es</code>
+          (conductor). Prueba esto: entra como administración y abre <strong>Mapa en vivo</strong>; en el móvil,
+          entra como conductor y marca que sube un alumno, y verás el cambio al momento.
+          <strong>Instalar la app:</strong> en Android, menú de usuario → <em>Instalar app</em>; en iPhone, Safari →
+          Compartir → <em>Añadir a pantalla de inicio</em>. La demo está en un plan gratuito: la primera carga puede tardar alrededor de 1 minuto.</p>
+      </div>
+    </article>
+    <!-- FixFlow: Angular + Java/Spring Boot con tests y CI -->
+    <article class="project-card featured featured-alt spotlight-card reveal">
       <a class="spotlight-media" href="https://fixflow-green.vercel.app" target="_blank" rel="noopener">
         <img src="images/fixflow-tablero.jpg" alt="Tablero Kanban de FixFlow con las reparaciones repartidas por estado: recibido, en diagnóstico, esperando aprobación, en reparación, listo para recoger y entregado" width="900" height="688" loading="lazy">
       </a>
@@ -168,7 +238,7 @@
       </div>
     </article>
     <!-- Gimnasio App: segundo destacado, la IA como valor añadido -->
-    <article class="project-card featured featured-alt spotlight-card reveal">
+    <article class="project-card featured spotlight-card reveal">
       <a class="spotlight-media" href="https://gimnasio-app-livid.vercel.app/" target="_blank" rel="noopener">
         <img src="images/gimnasio-ia.gif" alt="Demo del asistente IA: el socio genera su plan de entreno y nutrición, y el admin ve el resumen semanal y los avisos redactados por la IA" width="720" height="784" loading="lazy">
       </a>
@@ -241,8 +311,9 @@
         </p>
         <p>
           Fuera del trabajo construyo aplicaciones completas para aprender de verdad:
-          FixFlow, con Angular, Spring Boot, tests y CI, y una app de gimnasio con un
-          asistente de IA sobre la API de Claude. Las dos nacen de problemas reales: FixFlow,
+          FleetFlow, un SaaS para empresas de transporte con app móvil, 26 specs y 764 tests;
+          FixFlow, con Angular, Spring Boot, tests y CI; y una app de gimnasio con un
+          asistente de IA sobre la API de Claude. Todas nacen de problemas reales: FixFlow,
           de mi etapa como técnico, y la del gimnasio, de la necesidad de un familiar.
         </p>
         <p>
@@ -295,14 +366,14 @@
       <div class="method-box">
         <h3><i class='bx bx-wrench'></i> Herramientas</h3>
         <ul class="tech-list">
-          <li>SDD</li><li>TDD</li><li>MCP</li><li>Claude Code</li><li>Skills</li><li>CLAUDE.md</li>
+          <li>SDD</li><li>TDD</li><li>MCP</li><li>Claude Code</li><li>Agentes de IA</li><li>Skills</li><li>CLAUDE.md</li>
           <li>API de Claude</li><li>JSON + Zod</li><li>GitHub Actions</li>
         </ul>
       </div>
       <div class="method-box">
         <h3><i class='bx bx-bulb'></i> Por qué así</h3>
         <p>Los límites claros (especificación, reglas del proyecto y tests) hacen que la IA sea fiable. Con <strong>skills</strong> le doy a la IA mis convenciones una sola vez, en lugar de repetirlas en cada petición.</p>
-        <p class="method-proof"><i class='bx bx-check'></i> En práctica: <a href="#destacado">FixFlow</a>, desarrollado con Claude por MCP y con 58 tests en CI.</p>
+        <p class="method-proof"><i class='bx bx-check'></i> En práctica: <a href="#destacado">FleetFlow</a>, con 26 specs, 764 tests y cada PR revisada contra su spec, y <a href="#destacado">FixFlow</a>, desarrollado con Claude por MCP y con 58 tests en CI.</p>
       </div>
     </div>
   </section>
@@ -485,7 +556,7 @@
         <h3><i class='bx bx-server'></i> Backend principal</h3>
         <ul class="tech-list">
           <li>Java 21</li><li>Spring Boot</li><li>Spring Security (JWT)</li>
-          <li>Spring Data JPA</li><li>APIs REST</li>
+          <li>Spring Data JPA</li><li>APIs REST</li><li>C# / .NET 10</li><li>SignalR</li>
         </ul>
       </div>
       <div class="tech-col">
@@ -498,13 +569,14 @@
         <h3><i class='bx bx-check-shield'></i> Calidad y DevOps</h3>
         <ul class="tech-list">
           <li>JUnit 5</li><li>Mockito</li><li>MockMvc</li><li>Vitest</li>
+          <li>xUnit</li><li>Testcontainers</li>
           <li>Docker</li><li>GitHub Actions (CI)</li><li>Git / GitFlow</li>
         </ul>
       </div>
       <div class="tech-col">
         <h3><i class='bx bx-bot'></i> Desarrollo con IA</h3>
         <ul class="tech-list">
-          <li>SDD</li><li>TDD</li><li>MCP</li><li>Claude Code y skills</li>
+          <li>SDD</li><li>TDD</li><li>MCP</li><li>Agentes de IA</li><li>Claude Code y skills</li>
           <li>API de Claude (Anthropic)</li><li>Salidas estructuradas (JSON + Zod)</li>
           <li>Prompt engineering</li>
         </ul>
